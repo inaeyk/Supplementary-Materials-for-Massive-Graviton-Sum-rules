@@ -1,0 +1,18 @@
+>>> run
+PASS flat d 4 polarizations by weight (12, 24, 26, 25, 14, 8, 2, 1) coefficient identities 1134
+PASS curved d 4 polarizations by weight (12, 24, 26, 25, 14, 8, 2, 1) coefficient identities 1134
+PASS flat d 5 polarizations by weight (70, 83, 44, 34, 14, 8, 2, 1) coefficient identities 1932
+PASS curved d 5 polarizations by weight (70, 83, 44, 34, 14, 8, 2, 1) coefficient identities 1932
+PASS flat d 6 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS curved d 6 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS flat d 7 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS curved d 7 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS flat d 8 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS curved d 8 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS flat d 9 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS curved d 9 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS flat d 10 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS curved d 10 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS flat d 11 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS curved d 11 polarizations by weight (44, 62, 44, 34, 14, 8, 2, 1) coefficient identities 1728
+PASS angles
