@@ -44,7 +44,7 @@ This includes the quick calculation, all five-row solves, angular identities, re
 | Regenerate the three-dimensional diagrams and elimination | `rebuild3` | [Ten equations](reference/rebuild3/ten-conditions.md) |
 | Check parity-odd terms and form exchange | `odd3 odd4 oddcontacts vertices higher` | [Appendix D](appendix-d/README.md) |
 | Recalculate Table 2 and the data for Figures 2 and 3 | `bounds figures` | [Section 5](section-5/README.md) |
-| Check the optimal mass bounds and derive the three-dimensional dS gap in Figure 5 | `appendix-e` | [Appendix E](appendix-e/README.md) |
+| Check the scalar mass bounds and the dS gaps in Figures 4 and 6 | `appendix-e` | [Appendix E](appendix-e/README.md) |
 | Additional four-dimensional and symbolic-dimension checks | `extra` | [Coverage](section-4/README.md#angular-and-curvature-checks) |
 
 For a separate output location use `--out my-results`. With limited memory, `--jobs 1` reduces the number of Appendix C workers. The additional `odd3` calculation uses four workers. Run without Python optimization so the consistency checks remain enabled.

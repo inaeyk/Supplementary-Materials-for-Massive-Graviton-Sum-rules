@@ -18,7 +18,7 @@ MODES={
  'odd4':('appendix-d/four',['check_modes','check_vertices','check_ward_waves','check_ibp']),
  'oddcontacts':('appendix-d/contacts',['contacts','leading','realcheck']),
  'bounds':('section-5',['optimum','identities','ds','flat','table']),
- 'appendix-e':('appendix-e',['optimal','gap']),
+ 'appendix-e':('appendix-e',['optimal','gap','ds_intervals']),
  'figures':('section-5',['plot_unified_bounds','plot_flat_limit','plot_unified_limit']),
  'cross4':('section-4/four',['flat','curved']),
  'crossd':('section-4/symbolic',['alltests 33 PPPP PPPU PPPT PPUU PPVV PPVX PUUU PUVV PPUT PUPU PVPV PUPT PVPX PVUV'])}
@@ -67,6 +67,9 @@ def run(name,dest,jobs):
                     if json.loads(p.read_text('utf8'))!=json.loads((work/p.name).read_text('utf8')):
                         raise ArithmeticError('Different reference result for '+p.name)
                     print('MATCH',p.name,file=log)
+            if name=='appendix-e':
+                if (work/'ds-intervals.csv').read_text()!=(ROOT/'reference/appendix-e/ds-intervals.csv').read_text():
+                    raise ArithmeticError('Different Figure 4 intervals')
             if name=='bounds':
                 if (work/'table2.csv').read_text()!=(ROOT/'reference/bounds/table2.csv').read_text():
                     raise ArithmeticError('Different Table 2 entries')

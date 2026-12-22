@@ -6,11 +6,11 @@ Run the following command from the top of the distribution.
 python reproduce.py appendix-e
 ~~~
 
-The two programs use SymPy with exact rational coefficients. Compare
+The three programs use SymPy with exact rational coefficients. Compare
 `results/appendix-e/run.log` with the [reference output](../reference/appendix-e/output.txt).
 This stage is also part of `python reproduce.py full`.
 
-## E.1. Minkowski space and AdS
+## E.1. Minkowski space, AdS and weakly curved dS
 
 [optimal.py](optimal.py) starts from the mass polynomials (4.6). We write
 $\delta=(d-2)\chi$, $h=4/3$ and
@@ -31,6 +31,12 @@ $-18.312065$ and $-18.312064$ and place the second double zero between
 $7.67938$ and $7.67939$. The final check factors the endpoint polynomial
 and verifies positivity of the denominator of $F$. The optimization argument
 is given in the paper. See also the [Section 5 calculations](../section-5/README.md).
+
+For the extension to (5.13), [ds_intervals.py](ds_intervals.py) expands
+the numerators and denominators of the four expressions in Appendix E.1
+in $k=4-(d-1)^2\chi$, $v=d-5$ and $r=x-4/3$. It verifies nonnegative
+coefficients and strictly positive constant terms. The sign argument
+therefore includes $k=0$.
 
 ## E.2. The mass gap in three-dimensional dS
 
@@ -90,7 +96,7 @@ positive numerator and denominator coefficients in $t$. One scalar of
 squared coupling $C_0$ and mass squared $m_1^2 C_1/C_0$ suffices.
 At $t=0$ this scalar is massless and $b_1=0$.
 
-The resulting intervals in (6.8) and Figure 5 are
+The resulting intervals in (6.8) and Figure 6 are
 $$
  1<\frac{m_1^2}{H^2}<\frac{1}{1-u_0}=1.0896129088\ldots
  \qquad\text{or}\qquad \frac{m_1^2}{H^2}>3 .
@@ -98,3 +104,58 @@ $$
 Both edges of the excluded interval are attained if $b_1=0$ is allowed.
 The constructions solve the elastic sum rules for the lightest massive
 graviton. Scattering involving other species can impose additional constraints.
+
+## E.3. The higher-dimensional dS gaps and Figure 4
+
+[ds_intervals.py](ds_intervals.py) uses $t=\delta=(d-2)H^2/m_1^2$,
+$0<t<1$, and the rescaled polynomials $p,q$ of (E.5). As in E.2, take
+$b_1\ne0$ and nonnegative scalar squared masses. In (E.6) the weights
+are positive and $\ell=(3x-4)(x-t)/x$. Since the weighted sum of
+$\ell$ is strictly positive, some exchange must have $x>4/3$.
+
+A single exchange at $x>4/3$ with $p>0$ and $q\le0$ works with one
+scalar of mass squared $-m_1^2 q/p$. Conversely, a pointwise inequality
+$q\ge A p+B\ell$ on $x\ge1$ with $A,B\ge0$ excludes every spectrum if
+$B>0$ or if the inequality is strict throughout $x>4/3$. The two
+arguments together give the following checks.
+
+* **Section 5.5.** At $x_a=2(d-3)/(d-2)$ the scalar mass is nonnegative
+  for $t\le(d-3)/(d-1)$. For $d\ge6$ and $t>16(d-2)/[3(d-1)^2]$,
+  $p$ changes sign between $4/3$ and $x_a$, with $q<0$ at the zero.
+  A point just above the zero works. The overlap condition reduces to
+  $3v^2+20v+9>0$ for $v=d-8\ge0$. Thus all masses strictly above
+  the Higuchi bound are possible in these dimensions.
+* **Four tangencies.** The program isolates roots of the discriminant
+  of $q$ in $x$ by rational root counts. It checks the double zeros,
+  the third root below one, $p>0$ at the double zeros and the sign
+  of the derivative in $t$. Each tangency admits a massless scalar.
+  Concavity in $t$ then gives the allowed side with $x$ held fixed.
+  For $d=7$ the same concavity excludes the open interval between
+  tangencies. The second allowed branch reaches $t=20/27$.
+* **Six dimensions.** Interpolate $A$ from zero at $\delta_6$ to
+  $64/125$ at $64/75$. The derivative bound and endpoint factorization
+  make $q-Ap$ positive for $x>4/3$ in the excluded interval.
+  At $64/75$, the common zero of $p,q$ at $4/3$ requires $b_1=0$.
+* **Five dimensions.** Concavity and the discriminant of $S$ cover
+  $\delta_5<t\le15/16$. Closer to the Higuchi bound, put $u=1-t$.
+  The resultant of $S$ and $uD$ locates $u_5$ in (E.7), where the
+  solution without scalar exchange has $b_1=0$. The program checks
+  the common root $x_5$, the multiplier $\lambda$ and the double zero
+  of $J=xS+\lambda D$. Monotonicity for $x\ge4/3$ and polynomial lower
+  bounds for $1\le x\le4/3$ give $J\ge0$ for $u_5\le u\le1/16$.
+  The strictly positive coefficient $\lambda/u$ of $\ell$ excludes
+  the endpoint $u_5$ as well.
+
+### Reading the plot data
+
+The driver compares the generated file with the saved
+[Figure 4 coordinates](../reference/appendix-e/ds-intervals.csv).
+All masses on the horizontal axis are squared ratios $m_1^2/H^2$.
+The Higuchi value is the strict starting threshold. The left and right
+columns bound the excluded interval. An endpoint flag of 1 includes
+the endpoint in the exclusion and 0 leaves it out. Empty fields mean
+there is no gap. The last row shows $d=8$ as the first such dimension.
+Irrational coordinates are truncated to ten decimal places using
+certified rational bounds. The flags follow from the endpoint arguments
+in Sections 5 and 6 and Appendix E. The exact intervals for $d=5,6,7$
+are given in (E.8).

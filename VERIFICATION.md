@@ -18,7 +18,7 @@ The original reference run used 64-bit CPython 3.13.13 on Windows with the versi
 | `odd4` | Vertex, mode, Ward and integration-by-parts checks pass. Reversing the mismatch treatment changes a test coefficient. |
 | `oddcontacts` | Odd counts 49, 20, 14 and 4 in $d=4,5,6,7$. The 13 three-dimensional contacts are tested by `odd3`. |
 | `bounds` | All 32 Table 2 values agree at six decimal places. |
-| `appendix-e` | Check (E.1), the three-dimensional AdS transition and (E.4). The excluded values of $m_1^2/H^2$ in dS run from $1/\chi_{\rm dS}=1.0896129088\ldots$ through $3$. Both edges require $b_1=0$. |
+| `appendix-e` | Check (E.1), the three-dimensional AdS transition and (E.4). In three dimensions the excluded values of $m_1^2/H^2$ in dS run from $1/\chi_{\rm dS}=1.0896129088\ldots$ through $3$. Both edges require $b_1=0$. Check (5.13), the overlap for $d\ge8$, the exact intervals (E.8) and the Figure 4 coordinates. |
 | `figures` | Two CSV data sets and the two PDF figures. Data are calculated before plotting. |
 | `cross4` | Dedicated four-dimensional Minkowski calculation and 213 equations at each of 24 curved-space angles. |
 | `crossd` | Fourteen symbolic polarization tests at 33 rational angles each. |
@@ -39,7 +39,7 @@ The original reference run used 64-bit CPython 3.13.13 on Windows with the versi
 
 [reference/bounds](reference/bounds) and [reference/figures](reference/figures) give the six-place results and the numerical plot data. Calculation outputs are separate from these reference files.
 
-[Appendix E output](reference/appendix-e/output.txt) gives the exact checks and certified decimal digits. The [derivation](appendix-e/README.md) explains how the polynomial signs cover the full mass intervals in Figure 5.
+[Appendix E output](reference/appendix-e/output.txt) gives the exact checks and certified decimal digits. The [derivation](appendix-e/README.md) explains how the polynomial signs cover the full mass intervals in Figures 4 and 6. The [Figure 4 data](reference/appendix-e/ds-intervals.csv) include both endpoint flags.
 
 To check the integrity of the distribution, run `python verify_files.py`. This compares the packaged files against the SHA-256 manifest. It does not replace any physics check.
 

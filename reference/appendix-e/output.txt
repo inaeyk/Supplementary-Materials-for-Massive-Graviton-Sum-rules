@@ -17,4 +17,16 @@ PASS double root and negative third root
 PASS nonnegativity for u0 <= u <= 9/20 and every x >= 1
 PASS exclusion through m1^2/H^2 = 3 for nonzero b1
 PASS stable one-scalar family above the gap and both decoupled edges
+
+>>> ds_intervals
+PASS d >= 8 and the P-root construction for d >= 6
+d=5  t=0.523955774460...  x=1.494606257567...  m1^2/H^2=5.725674085931...
+d=6  t=0.600373198671...  x=1.519268845445...  m1^2/H^2=6.662522592367...
+d=7  t=0.692427034893...  x=1.452913168144...  m1^2/H^2=7.220977443161...
+d=7  t=0.738781448817...  x=1.363030046095...  m1^2/H^2=6.767901397640...
+PASS d=6 interpolation and decoupled edge
+d=5  u5=0.036065589394...  x5=1.488635863145...  lambda=0.626499435394...  m1^2/H^2=3.112244948404...
+PASS d=5 exclusions, scalar-free family and edge
+PASS weak-curvature scalar mass bound (5.13)
+PASS Figure 4 coordinates
 PASS appendix-e
