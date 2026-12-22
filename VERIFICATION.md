@@ -39,7 +39,7 @@ The original reference run used 64-bit CPython 3.13.13 on Windows with the versi
 
 [reference/bounds](reference/bounds) and [reference/figures](reference/figures) give the six-place results and the numerical plot data. Calculation outputs are separate from these reference files.
 
-[Appendix E output](reference/appendix-e/output.txt) gives the exact checks and certified decimal digits. The [derivation](appendix-e/README.md) explains how the polynomial signs cover the full mass intervals in Figures 4 and 6. The [Figure 4 data](reference/appendix-e/ds-intervals.csv) include both endpoint flags.
+[Appendix E output](reference/appendix-e/output.txt) gives the exact checks and certified decimal digits. The [derivation](appendix-e/README.md) explains how the polynomial signs cover the full mass intervals in Figure 4. The [Figure 4 data](reference/appendix-e/ds-intervals.csv) include both endpoint flags.
 
 To check the integrity of the distribution, run `python verify_files.py`. This compares the packaged files against the SHA-256 manifest. It does not replace any physics check.
 

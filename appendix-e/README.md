@@ -96,7 +96,7 @@ positive numerator and denominator coefficients in $t$. One scalar of
 squared coupling $C_0$ and mass squared $m_1^2 C_1/C_0$ suffices.
 At $t=0$ this scalar is massless and $b_1=0$.
 
-The resulting intervals in (6.8) and Figure 6 are
+The resulting intervals in (6.8) and Figure 4 are
 $$
  1<\frac{m_1^2}{H^2}<\frac{1}{1-u_0}=1.0896129088\ldots
  \qquad\text{or}\qquad \frac{m_1^2}{H^2}>3 .
