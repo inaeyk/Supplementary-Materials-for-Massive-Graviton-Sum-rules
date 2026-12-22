@@ -18,6 +18,7 @@ MODES={
  'odd4':('appendix-d/four',['check_modes','check_vertices','check_ward_waves','check_ibp']),
  'oddcontacts':('appendix-d/contacts',['contacts','leading','realcheck']),
  'bounds':('section-5',['optimum','identities','ds','flat','table']),
+ 'appendix-e':('appendix-e',['optimal','gap']),
  'figures':('section-5',['plot_unified_bounds','plot_flat_limit','plot_unified_limit']),
  'cross4':('section-4/four',['flat','curved']),
  'crossd':('section-4/symbolic',['alltests 33 PPPP PPPU PPPT PPUU PPVV PPVX PUUU PUVV PPUT PUPU PVPV PUPT PVPX PVUV'])}

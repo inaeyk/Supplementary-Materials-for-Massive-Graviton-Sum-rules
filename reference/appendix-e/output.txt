@@ -1,0 +1,20 @@
+>>> optimal
+PASS comparison at x=1 and trial bound
+PASS double-zero matching and the unsquared relation (E.1)
+PASS d=3 thresholds chi_+ and chi_- in (E.2) and (E.3)
+PASS unique transition -18.312065 < chi_c < -18.312064, 7.67938 < x_+ < 7.67939
+PASS endpoint factorization and D > 0 for chi <= 0, x >= 1
+
+>>> gap
+PASS scalar-free family and (E.4)
+PASS resultant and physical common root
+u0 = 0.0822428847...
+chi_dS = 0.9177571152...
+x0 = 2.0397766434...
+1/chi_dS = 1.0896129088...
+lambda = 2.6195394936...
+PASS double root and negative third root
+PASS nonnegativity for u0 <= u <= 9/20 and every x >= 1
+PASS exclusion through m1^2/H^2 = 3 for nonzero b1
+PASS stable one-scalar family above the gap and both decoupled edges
+PASS appendix-e
