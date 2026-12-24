@@ -1,4 +1,4 @@
-# Massive Graviton Sum Rules in Curved Spacetimes
+# Massive Graviton Sum Rules in Curved Spacetimes(arXiv:2612.38006)
 
 Supplementary calculations for the paper by Savdeep Sethi and Kai Yan.
 
